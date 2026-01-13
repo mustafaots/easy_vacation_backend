@@ -10,11 +10,11 @@ app.use(express.urlencoded({ extended: true, limit: '50mb' }));
 app.use(requestLogger);
 
 app.get('/healthz', (_req, res) => {
-  res.json({ status: 'ok' });
+  res.json({ status: 'OK' });
 });
 
 app.get('/kaithheathcheck ', (_req, res) => {
-  res.json({ status: 'ok' });
+  res.json({ status: 'OK' });
 });
 
 app.use('/api', routes);
